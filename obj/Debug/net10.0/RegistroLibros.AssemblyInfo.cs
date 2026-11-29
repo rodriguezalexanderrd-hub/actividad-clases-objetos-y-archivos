@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RegistroLibros")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd464df71853887a9b388e57e5af0548cb0265d3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+702646924adf0c1c8f188a30941e0627a17358c4")]
 [assembly: System.Reflection.AssemblyProductAttribute("RegistroLibros")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RegistroLibros")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
