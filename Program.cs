@@ -77,3 +77,47 @@ catch (UnauthorizedAccessException error)
     Console.Error.WriteLine($"No se pudo guardar el archivo: {error.Message}");
     return 1;
 }
+
+// Pide un dato de texto hasta que el usuario escriba algo.
+static string LeerTexto(string campo)
+{
+    while (true)
+    {
+        Console.Write($"{campo}: ");
+        string texto = Console.ReadLine() ?? throw new EndOfStreamException();
+
+        if (!string.IsNullOrWhiteSpace(texto))
+        {
+            return texto.Trim();
+        }
+
+        Console.WriteLine("Este campo es obligatorio.");
+    }
+}
+
+// Valida que el año y el número de páginas sean enteros mayores que cero.
+static int LeerEnteroPositivo(string campo)
+{
+    while (true)
+    {
+        string texto = LeerTexto(campo);
+
+        if (int.TryParse(texto, out int numero) && numero > 0)
+        {
+            return numero;
+        }
+
+        Console.WriteLine("Escribe un número entero mayor que cero.");
+    }
+}
+
+// Cada objeto de esta clase representa un libro con sus seis datos.
+public class Libros
+{
+    public string Codigo { get; set; } = "";
+    public string Titulo { get; set; } = "";
+    public string Autor { get; set; } = "";
+    public int Anio { get; set; }
+    public string Editorial { get; set; } = "";
+    public int NumeroPaginas { get; set; }
+}
