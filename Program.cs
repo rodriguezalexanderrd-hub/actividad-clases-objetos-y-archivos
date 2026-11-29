@@ -29,7 +29,7 @@ try
             NumeroPaginas = LeerEnteroPositivo("Número de páginas")
         };
     }
-}
+
 
 
 // Reunimos los datos en un solo texto para mostrarlo y guardarlo.
